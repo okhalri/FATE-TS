@@ -1,0 +1,41 @@
+{
+  "name": "fate-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "rbxtsc",
+    "watch": "rbxtsc -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@rbxts/compiler-types": "^3.0.0-types.0",
+    "@rbxts/types": "^1.0.915",
+    "@typescript-eslint/eslint-plugin": "^8.58.1",
+    "@typescript-eslint/parser": "^8.58.1",
+    "eslint": "^10.2.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-roblox-ts": "^1.4.0",
+    "prettier": "^3.8.2",
+    "roblox-ts": "^3.0.0",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@rbxts/charm": "^0.10.0",
+    "@rbxts/charm-sync": "^0.3.0",
+    "@rbxts/matter": "^0.8.5",
+    "@rbxts/plasma": "^0.4.5",
+    "@rbxts/profile-store": "^1.0.3",
+    "@rbxts/react": "^17.3.7-ts.1",
+    "@rbxts/react-charm": "^0.3.0",
+    "@rbxts/react-ripple": "^3.0.1",
+    "@rbxts/react-roblox": "^17.3.7-ts.1",
+    "@rbxts/ripple": "^0.10.2",
+    "@rbxts/services": "^1.6.0",
+    "@rbxts/signal": "^1.1.1"
+  }
+}
